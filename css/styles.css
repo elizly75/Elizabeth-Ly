@@ -1,0 +1,177 @@
+/* Portfolio Styles */
+#title {
+  background-color: #ffffff;
+}
+
+.container-fluid {
+  padding: 3% 15%;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-family: "Open Sans";
+  font-weight: 300;
+  color: #000000;
+}
+
+p {
+  color: #000000;
+}
+
+/* Navigation Bar */
+.navbar {
+  padding: 0 0 4.5rem;
+}
+
+.navbar-brand {
+  font-family: "DM Serif Text";
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.nav-item {
+  padding: 0 18px;
+}
+
+.nav-link {
+  font-family: "Open Sans";
+  font-size: 1.2rem;
+  color: #000000;
+}
+
+/* Title Image */
+.title-image {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 10px;
+  display: block;
+  margin: 0 auto;
+}
+
+/* Resume Section */
+#resume {
+  background-color: #f8f8f8;
+  padding: 60px 0;
+}
+
+#resume h2 {
+  font-family: "Open Sans";
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.resume-embed iframe {
+  width: 100%;
+  height: 600px;
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Resume Download Button */
+#resume .btn {
+  margin-top: 20px;
+  font-family: "Open Sans";
+  font-size: 1.1rem;
+}
+
+/* Work */
+#work {
+  background-color: #ffffff;
+  padding: 70px 0;
+}
+
+#work h2 {
+  color: #000000;
+  font-weight: 600;
+}
+
+#work h5,
+#work p,
+#work .carousel-caption {
+  color: #ffffff;
+}
+
+/* Center each carousel column */
+#work .col-lg-4 {
+  display: flex;
+  justify-content: center;
+}
+
+/* Carousel container */
+.carousel {
+  width: 100%;
+  max-width: 350px;
+}
+
+/* Carousel images */
+.carousel-item img {
+  width: 100%;
+  max-height: 450px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* White arrows */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(1);
+}
+
+/* Caption styling */
+.carousel-caption {
+  background: rgba(0, 0, 0, 0.45);
+  padding: 10px 15px;
+  border-radius: 6px;
+}
+
+/* Indicators styling */
+.carousel-indicators li {
+  background-color: #ffffff;
+}
+
+.carousel-indicators .active {
+  background-color: #999999;
+}
+
+/* Contact Section */
+#footer {
+  background-color: #f8f8f8;
+  padding: 60px 0;
+}
+
+#footer h2 {
+  font-family: "Open Sans";
+  font-weight: 600;
+  color: #000000;
+}
+
+#footer p {
+  font-family: "Open Sans";
+  color: #333333;
+  font-size: 1.1rem;
+}
+
+#footer .form-control {
+  border-radius: 6px;
+  padding: 12px;
+}
+
+#footer .btn {
+  font-family: "Open Sans";
+  font-size: 1.1rem;
+  padding: 10px 25px;
+  border-radius: 6px;
+}
+
+#footer i {
+  color: #000000;
+  transition: 0.3s;
+}
+
+#footer i:hover {
+  color: #555555;
+}
